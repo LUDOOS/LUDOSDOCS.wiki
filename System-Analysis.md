@@ -1,0 +1,1 @@
+This section describes the final outline of our software project by detecting the software methods and chosen framework.
